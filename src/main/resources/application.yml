@@ -1,0 +1,24 @@
+server:
+    port: 8080
+
+providers:
+  ola:
+    base-url: http://localhost:8080/mock/ola
+    # api-key: ${OLA_API_KEY}
+  uber:
+    base-url: http://localhost:8080/mock/uber
+    # api-key: ${UBER_API_KEY}
+  rapido:
+    base-url: http://localhost:8080/mock/rapido
+    # api-key: ${RAPIDO_API_KEY}
+
+google:
+  api:
+    key: YOUR_GOOGLE_MAPS_API_KEY
+
+spring:
+  redis:
+    host: redis
+    port: 6379
+  cache:
+    type: redis
