@@ -18,7 +18,7 @@ google:
 
 spring:
   redis:
-    host: redis
+    host: ${SPRING_REDIS_HOST:localhost}
     port: 6379
   cache:
     type: redis
