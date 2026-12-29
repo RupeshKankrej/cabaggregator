@@ -159,19 +159,19 @@ public class MockProviderController {
                                                 "rideType", "Micro",
                                                 "estimatedFare", round(rs.distanceInKm * 10 + 20),
                                                 "distanceInKm", round(rs.distanceInKm),
-                                                "etaSeconds", rs.durationInMinutes * 60,
+                                                "etaSeconds", 120 + rnd.nextInt(240),
                                                 "provider", "OLA"),
                                 Map.of(
                                                 "rideType", "Mini",
                                                 "estimatedFare", round(rs.distanceInKm * 12 + 30),
                                                 "distanceInKm", round(rs.distanceInKm),
-                                                "etaSeconds", rs.durationInMinutes * 60,
+                                                "etaSeconds", 120 + rnd.nextInt(240),
                                                 "provider", "OLA"),
                                 Map.of(
                                                 "rideType", "Sedan",
                                                 "estimatedFare", round(rs.distanceInKm * 16 + 40),
                                                 "distanceInKm", round(rs.distanceInKm),
-                                                "etaSeconds", rs.durationInMinutes * 60,
+                                                "etaSeconds", 180 + rnd.nextInt(300),
                                                 "provider", "OLA"));
         }
 
